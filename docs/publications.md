@@ -2,44 +2,27 @@
 hide:
   - toc
 ---
-<!--
-CHECKLIST FOR THIS PAGE:
-- [ ] Replace each [YOUR ...] placeholder with your actual information
-- [ ] Add or remove entries in each section as needed
-- [ ] Remove sections that are not applicable (e.g., Theses, Conference Presentations)
-- [ ] Add DOI or URL links where available
--->
 
 # Publications
 
 ## Journal Articles
 
-1. [YOUR NAME], [CO-AUTHOR NAME], and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
-2. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
-3. [YOUR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
----
-
-## Conference Papers & Presentations
-
-1. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
-
-2. [YOUR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
+1. Byaruhanga, L. R. (2023). "Effect of Corporate Directorship on Firm Performance: Cases of Companies Listed on the Uganda Securities Exchange (USE)." *International Journal of Innovative Science and Research Technology*, Vol. 8, Issue 6. [doi:10.5281/zenodo.10638083](https://doi.org/10.5281/zenodo.10638083)
 
 ---
 
 ## Theses
 
-- [YOUR NAME] ([YEAR]). *[Your thesis title]*. [Degree type] thesis. [University Name].
+- Byaruhanga, L. R. (2026). *Crop type mapping of coffee and tea in Uganda using machine learning and satellite remote sensing*. M.Sc. thesis, Land Management and Geospatial Science. Technical University of Munich.
+
+- Byaruhanga, L. R. (2016). *Assessing the Impact of Urban Sprawl on Land Use Patterns: A Case Study of Seeta Parish, Goma Sub County, Mukono District*. B.Sc. dissertation. Makerere University.
 
 ---
 
-## Reports & Technical Documents
+## Technical Reports
 
-- [YOUR NAME] et al. ([YEAR]). *[Report title]*. [Organization Name]. [URL or DOI if available]
+- Byaruhanga, L. R. (2025). *Large-Scale Forest Height Estimation Using UAVSAR PolInSAR Data*. Coursework report, Chair of Data Science in Earth Observation, Technical University of Munich. [View project](projects/uavsar-polinsar-forest-height.md)
 
 ---
 
-*For citation counts and a full list, see [Google Scholar](https://scholar.google.com) or [ResearchGate](https://www.researchgate.net).*
+*For an up-to-date list, see my [ORCID profile](https://orcid.org/0009-0005-8474-3294).*

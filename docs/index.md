@@ -1,121 +1,104 @@
 ---
 hide:
+  - navigation
   - toc
 ---
-<!--
-CHECKLIST FOR THIS PAGE:
-- [ ] Replace [YOUR NAME] with your full name (3 places)
-- [ ] Replace [YOUR JOB TITLE] with your current or target role
-- [ ] Replace [YOUR TAGLINE] with a short phrase describing your focus
-- [ ] Rewrite the About Me paragraph with your own words
-- [ ] Replace assets/images/profile.png with your actual photo (keep the filename or update it below)
-- [ ] Replace assets/images/about.png with your own image (a field photo, map, or workspace shot)
-- [ ] Edit the skill cards to match your actual skills (add, remove, or rename cards as needed)
-- [ ] Update GitHub and LinkedIn links in the Connect section
-- [ ] Add your CV PDF to docs/assets/ and update the filename in the Download CV button
--->
 
+![Louis Roy Byaruhanga](assets/images/profile.png){ .profile-image }
 
+# Louis Roy Byaruhanga
 
-<div class="hero">
-  <img src="assets/images/profile.png" alt="Louis Roy Byaruhanga" class="profile-photo">
-  <h1>Louis Roy Byaruhanga</h1>
-  <p><strong>Geospatial Analyst</strong></p>
-  <p><em>[YOUR TAGLINE — e.g., Turning spatial data into insights | GIS | Remote Sensing | Python]</em></p>
-</div>
+**Geospatial Analyst · Earth Observation and SAR**
+
+*Operational satellite-image interpretation and change detection for land-use monitoring and compliance.*
 
 ---
 
 ## About Me
 
-<div class="about-section" markdown>
-<div class="about-text" markdown>
+I am a geospatial analyst based in Munich, specialising in Earth Observation and SAR. I have two years of operational satellite-image interpretation and change detection experience at osapiens Holding GmbH, where I support EU Deforestation Regulation (EUDR) monitoring across global supply chains. My hands-on SAR work includes Sentinel-1 calibration, speckle filtering, coregistration, terrain correction, and multi-temporal change detection in SNAP, together with polarimetric coherence and Pauli decomposition of airborne UAVSAR PolInSAR data.
 
-[Replace this paragraph with your own bio. Write 3–4 sentences covering: your background and
-what you specialize in, the kinds of problems you work on, the tools and methods you use,
-and what you are currently looking for. Example below:]
+I recently completed an M.Sc. in Land Management and Geospatial Science at the Technical University of Munich (grade 1.5), with a thesis on machine-learning-based crop type mapping of coffee and tea in Uganda. Alongside my studies I work as a Student Research Assistant at the TUM Chair of Real Estate Development on urban walkability and Germany's Carbon Atlas.
 
-I am a geospatial data scientist with a background in remote sensing and machine learning.
-I work on extracting actionable insights from satellite imagery and large spatial datasets
-using Python, Google Earth Engine, and open-source GIS tools. I am passionate about applying
-GeoAI techniques to real-world challenges in land use mapping, climate monitoring, and urban
-planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TARGET LOCATION].
+Before Munich I spent six years on Uganda's national road and power-transmission infrastructure, first as a Land Acquisition Officer at UNRA and then as a Valuation Surveyor at UETCL — handling GIS-based land-suitability analysis, valuation, due diligence, and grievance management, reporting to government agencies and the communities affected.
 
-</div>
-
-<div class="about-image">
-  <img src="assets/images/about.png" alt="About">
-</div>
-
-</div>
+![About](assets/images/about.png){ .about-image }
 
 ---
 
-[View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
-[Download CV :material-download:](assets/Louis_Roy_Byaruhanga_Resume April_2026.pdf){ .md-button }
-
+[View My Projects](projects/){ .md-button .md-button--primary }
+[Download CV](assets/Louis_Roy_Byaruhanga_Resume_Oct_26.pdf){ .md-button }
 
 ---
 
 ## Skills
 
-<div class="grid cards" markdown>
-
--   :material-layers:{ .lg .middle } **GIS & Remote Sensing**
+- **SAR Exploitation**
 
     ---
 
-    - QGIS, ArcGIS Pro, Google Earth Engine
-    - GDAL / OGR, GRASS GIS
-    - Multispectral and SAR image analysis
-    - Cloud Native Geospatial (COG, STAC, Zarr)
+    * Sentinel-1 GRD preprocessing: radiometric calibration to σ⁰, speckle filtering, coregistration, terrain correction, dB conversion
+    * Multi-temporal change detection and water masking
+    * PolSAR/PolInSAR: complex coherence, Pauli RGB decomposition, RVoG height inversion
+    * Reading backscatter, coherence, and scattering mechanisms (surface, volume, double-bounce)
 
--   :material-code-braces:{ .lg .middle } **Programming**
-
-    ---
-
-    - Python — GeoPandas, NumPy, Pandas, Matplotlib
-    - R — sf, terra, ggplot2
-    - JavaScript — Leaflet, MapLibre GL
-    - SQL, PostgreSQL + PostGIS
-
--   :material-star-four-points:{ .lg .middle } **Machine Learning & GeoAI**
+- **Imagery Analysis**
 
     ---
 
-    - Supervised classification — Random Forest, XGBoost
-    - Deep learning for image segmentation — U-Net, SAM
-    - scikit-learn, PyTorch, TensorFlow
-    - Object detection in satellite imagery
+    * Visual interpretation of multi-temporal optical imagery
+    * Land-cover and activity change detection
+    * Corroborating SAR findings against optical data
+    * False-positive review and QA/QC of model outputs
+    * Image enhancement, noise filtering, PCA pan-sharpening
 
--   :material-earth:{ .lg .middle } **Web Mapping & Data**
-
-    ---
-
-    - Leaflet.js, Folium, MapLibre GL JS
-    - Cloud storage — AWS S3, Google Cloud Storage
-    - Data formats — GeoTIFF, GeoParquet, NetCDF
-    - Streamlit for data-driven web apps
-
--   :material-database:{ .lg .middle } **Data & Cloud**
+- **Data Sources**
 
     ---
 
-    - PostgreSQL + PostGIS
-    - Cloud storage: AWS S3, Google Cloud Storage
-    - Data formats: GeoJSON, GeoTIFF, NetCDF, Zarr, GeoParquet
+    * Sentinel-1, Sentinel-2, Landsat 8/9
+    * PlanetScope, NASA UAVSAR
+    * Very-high-resolution aerial and satellite imagery
+    * DMSP-OLS night lights
 
--   :material-airplane:{ .lg .middle } **Drone / UAV Data Processing**
+- **Software**
 
-    - Mission planning and flight operations
-    - Photogrammetry: Agisoft Metashape, OpenDroneMap
-    - Point cloud processing: CloudCompare, PDAL
-</div>
+    ---
 
+    * QGIS, ArcGIS Pro, SNAP
+    * Google Earth Engine
+    * MATLAB
+    * PostgreSQL, Git
+
+- **Programming & Machine Learning**
+
+    ---
+
+    * Python: GDAL, rasterio, fiona, GeoPandas, NumPy, pandas
+    * scikit-learn, XGBoost, PyTorch, Lightning, TorchGeo
+    * Classification, semantic segmentation, transfer learning
+    * Geographic cross-validation
+
+- **Land Administration & Reporting**
+
+    ---
+
+    * Case reports, maps, and briefings for customers, government agencies, and communities
+    * Valuation, land acquisition, resettlement, grievance management
+    * Due diligence and risk screening
+    * RICS Associate · RICS Accredited Mediator · ISU · IRWA
+
+- **Languages**
+
+    ---
+
+    * English (native)
+    * German (A2)
 
 ---
 
 ## Connect
 
-[GitHub](https://github.com/[YOUR-GITHUB-USERNAME]){ .md-button }
-[LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]){ .md-button }
+[GitHub](https://github.com/louisroyb){ .md-button }
+[LinkedIn](https://www.linkedin.com/in/louis-roy-byaruhanga-489a6997/){ .md-button }
+[ORCID](https://orcid.org/0009-0005-8474-3294){ .md-button }

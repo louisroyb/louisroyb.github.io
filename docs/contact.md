@@ -19,4 +19,4 @@ Feel free to reach out through any of the channels below.
 
 ---
 
-[Download CV :material-download:](assets/Louis_Roy_Byaruhanga_Resume%20April_2026.pdf){ .md-button .md-button--primary }
+[Download CV :material-download:](assets/Louis_Roy_Byaruhanga_Resume_Oct_26.pdf){ .md-button .md-button--primary }

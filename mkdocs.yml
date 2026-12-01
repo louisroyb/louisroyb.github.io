@@ -1,42 +1,33 @@
 # ============================================================
 # PORTFOLIO CONFIGURATION
-# Edit all lines marked [YOUR ...] to customize your site
 # ============================================================
 
-site_name: "Louis Roy's Gesopatial Portfolio - Geospatial Portfolio"
-site_description: "Portfolio of Louis Roy B — GIS, Remote Sensing, and Spatial Data Science"
+site_name: "Louis Roy Byaruhanga — Geospatial Portfolio"
+site_description: "Portfolio of Louis Roy Byaruhanga — Earth Observation, SAR, GIS, and Spatial Data Science"
 site_author: "Louis Roy Byaruhanga"
-# After your site is live, uncomment and set this to your actual GitHub Pages URL:
-# site_url: "https://louisroyb.github.io/"
+site_url: "https://louisroyb.github.io/"
 
 theme:
   name: material
-  # Icon used as both the site logo (header) and browser favicon.
-  # Browse icons at https://squidfunk.github.io/mkdocs-material/reference/icons-emojis/
-  # and replace "material/earth" with any "material/..." icon name you prefer.
   icon:
     logo: material/earth
   palette:
-    # To change the color, edit the 'primary' and 'accent' values below for both
-    # the 'default' (light) and 'slate' (dark) schemes.
-    # Available colors: red, pink, purple, deep purple, indigo, blue, light blue,
-    # cyan, teal, green, light green, lime, yellow, amber, orange, deep orange
-    - scheme: default            # Light mode
+    - scheme: default
       primary: lime
       accent: blue
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
-    - scheme: slate              # Dark mode
+    - scheme: slate
       primary: blue
       accent: teal
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
   features:
-    - navigation.tabs            # Top-level nav items shown as horizontal tabs
-    - navigation.top             # Back-to-top button when scrolling up
-    - content.code.copy          # Copy button on all code blocks
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
   font:
     text: Roboto
     code: Roboto Mono
@@ -45,13 +36,13 @@ extra_css:
   - assets/css/extra.css
 
 markdown_extensions:
-  - md_in_html        # Allows Markdown inside HTML blocks (used for project cards)
-  - attr_list         # Allows adding CSS classes to elements: ![img](url){ .class }
-  - admonition        # Note/warning/tip boxes
-  - pymdownx.details  # Collapsible admonition blocks
+  - md_in_html
+  - attr_list
+  - admonition
+  - pymdownx.details
   - pymdownx.superfences
   - tables
-  - pymdownx.emoji:   # Renders :material-icon: and :fontawesome-brands-icon: inline icons
+  - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
@@ -60,12 +51,13 @@ copyright: "Copyright &copy; Louis Roy Byaruhanga"
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/[YOUR-GITHUB-USERNAME]
+      link: https://github.com/louisroyb
     - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]
+      link: https://www.linkedin.com/in/louis-roy-byaruhanga-489a6997/
+    - icon: fontawesome/brands/orcid
+      link: https://orcid.org/0009-0005-8474-3294
     - icon: material/email
-      link: mailto:[YOUR-EMAIL-ADDRESS]
-
+      link: mailto:byarus69@gmail.com
 
 plugins:
   - search
@@ -76,14 +68,7 @@ nav:
   - Home: index.md
   - Projects:
     - "All Projects": projects/index.md
-    - "Sample Project": projects/sample-project.md
-    - "Jupyter Notebook Project": projects/sample-notebook.ipynb
-    # HOW TO ADD A NEW PROJECT:
-    # 1. Copy docs/projects/sample-project.md to docs/projects/your-project-name.md
-    #    (or drop an .ipynb file into docs/projects/ for a Jupyter notebook project)
-    # 2. Edit the new file with your project content
-    # 3. Add a line below (same format): - "Your Project Title": projects/your-project-name.md
-    # 4. Add a project card on docs/projects/index.md
+    - "Forest Height Estimation (UAVSAR PolInSAR)": projects/uavsar-polinsar-forest-height.md
   - Publications: publications.md
   - Experience: experience.md
   - Contact: contact.md
