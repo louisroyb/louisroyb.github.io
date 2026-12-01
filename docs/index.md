@@ -10,7 +10,7 @@ hide:
 
 **Geospatial Analyst · Earth Observation and SAR**
 
-*Operational satellite-image interpretation and change detection for land-use monitoring and compliance.*
+*Satellite evidence for land-use change, deforestation risk, and commodity supply chains.*
 
 ---
 
@@ -28,6 +28,47 @@ Before Munich I spent six years on Uganda's national road and power-transmission
 
 [View My Projects](projects/){ .md-button .md-button--primary }
 [Download CV](assets/Louis_Roy_Byaruhanga_Resume_Oct_26.pdf){ .md-button }
+
+---
+
+## Featured Work — EUDR Deforestation Monitoring
+
+Under the EU Deforestation Regulation, operators placing commodities such as coffee, cocoa, palm oil, rubber, soy, beef, and wood on the EU market must prove their supply chains are deforestation-free. My day-to-day at osapiens is making sure the satellite evidence behind those claims actually holds up.
+
+<div class="commodity-grid" markdown>
+
+<div class="commodity-card" markdown>
+![Smallholder coffee gardens along forest edges, East Africa](assets/images/commodities/coffee.jpg)
+<div class="caption">Smallholder coffee gardens along forest edges, East Africa</div>
+</div>
+
+<div class="commodity-card" markdown>
+![Industrial oil palm estates and remaining canopy, Southeast Asia](assets/images/commodities/palm-oil.jpg)
+<div class="caption">Industrial oil palm estates and remaining canopy, Southeast Asia</div>
+</div>
+
+<div class="commodity-card" markdown>
+![Tapped rubber plantations and cleared boundaries](assets/images/commodities/rubber.jpg)
+<div class="caption">Tapped rubber plantations and cleared boundaries</div>
+</div>
+
+</div>
+
+<div class="case-study" markdown>
+
+<div class="case-study-block" markdown>
+**The problem.** Automated deforestation models flag thousands of supplier plots as potentially non-compliant. Many of those flags are real; many are false positives driven by cloud shadow, seasonal change, agroforestry structure, or regrowth being misread as loss. Every flag that goes out the door has to stand up to a customer and, eventually, to a regulator.
+</div>
+
+<div class="case-study-block" markdown>
+**What I do.** I interpret multi-temporal Sentinel-2, PlanetScope, and very-high-resolution imagery in QGIS, ArcGIS Pro, and Google Earth Engine to review model outputs plot by plot. I triage false positives, spot spatial inconsistencies, and provide land-use labels that feed back into model performance across biomes and production systems. I also work directly with customers on flagged non-compliant plots — explaining what the imagery actually shows, what next steps are available, and bringing their feedback back into the monitoring workflow.
+</div>
+
+<div class="case-study-block" markdown>
+**Why it matters.** Deforestation monitoring is only as credible as the imagery underneath it and the human review on top of it. Getting that review right is what turns an EO pipeline into evidence a trader, a regulator, or a court can act on.
+</div>
+
+</div>
 
 ---
 
