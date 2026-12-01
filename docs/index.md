@@ -48,8 +48,8 @@ Under the EU Deforestation Regulation, operators placing commodities such as cof
 </div>
 
 <div class="commodity-card" markdown>
-![Tapped rubber plantations and cleared boundaries](assets/images/commodities/rubber.jpg)
-<div class="caption">Tapped rubber plantations and cleared boundaries</div>
+![Primary rainforest meeting a cleared timber extraction site](assets/images/commodities/forest-loss.jpg)
+<div class="caption">Primary rainforest meeting a cleared extraction site</div>
 </div>
 
 </div>
