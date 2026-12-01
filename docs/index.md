@@ -48,10 +48,14 @@ Under the EU Deforestation Regulation, operators placing commodities such as cof
 </div>
 
 <div class="commodity-card" markdown>
-![Primary rainforest meeting a cleared timber extraction site](assets/images/commodities/forest-loss.jpg)
-<div class="caption">Primary rainforest meeting a cleared extraction site</div>
+![Rubber and oil palm plantations beside a mangrove estuary, Krabi, Thailand](assets/images/commodities/rubber-palm-krabi.jpg)
+<div class="caption">Rubber and oil palm meeting a mangrove estuary, Krabi, Thailand</div>
 </div>
 
+</div>
+
+<div class="image-credits" markdown>
+Image credits: oil palm and coffee photos used with permission of Subhamathi Thiruvenkatam. Krabi photo by [Peter Prokosch / GRID-Arendal](https://www.grida.no/resources/3058), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 </div>
 
 <div class="case-study" markdown>

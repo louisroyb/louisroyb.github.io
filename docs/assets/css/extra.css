@@ -168,3 +168,15 @@
 .case-study-block strong {
   color: var(--md-primary-fg-color);
 }
+
+/* Image credits footnote under the commodity strip */
+.image-credits {
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color--light);
+  font-style: italic;
+  margin: -0.5rem 0 1rem 0;
+}
+.image-credits a {
+  color: var(--md-default-fg-color--light);
+  text-decoration: underline;
+}
