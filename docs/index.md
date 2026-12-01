@@ -48,8 +48,8 @@ Under the EU Deforestation Regulation, operators placing commodities such as cof
 </div>
 
 <div class="commodity-card" markdown>
-![Rubber and oil palm plantations beside a mangrove estuary, Krabi, Thailand](assets/images/commodities/rubber-palm-krabi.jpg)
-<div class="caption">Rubber and oil palm meeting a mangrove estuary, Krabi, Thailand</div>
+![Rubber and oil palm plantations meeting remaining forest, south Krabi, Thailand](assets/images/commodities/rubber-palm-krabi.jpg)
+<div class="caption">Rubber and oil palm meeting remaining forest, south Krabi, Thailand</div>
 </div>
 
 </div>
