@@ -270,3 +270,9 @@
 .md-typeset .hero-headline em { font-style: italic; font-weight: 700; color: #3f6b12; }
 [data-md-color-scheme="slate"] .md-typeset .hero-headline em { color: #c5e1a5; }
 .q-card .q-num { color: var(--md-default-fg-color--light); margin-right: .35rem; }
+/* project cards: equal heights, filled 16:9 thumbnails */
+.q-grid { align-items: stretch; }
+.md-typeset a.q-card { height: 100%; background: var(--md-default-bg-color); }
+.q-card img { object-fit: cover; background: none; display: block; }
+.q-card .q-desc { margin-top: auto; }
+.q-card .q-desc { margin-top: 0; }

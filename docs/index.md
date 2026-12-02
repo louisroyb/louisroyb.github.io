@@ -74,36 +74,31 @@ Krabi photo by [Peter Prokosch / GRID-Arendal](https://www.grida.no/resources/30
 
 ## Selected projects { #projects }
 
-<div class="q-grid" markdown>
-
+<div class="q-grid">
 <a class="q-card" href="projects/uavsar-polinsar-forest-height/">
-<img src="assets/images/SAR.png" alt="Forest height map from UAVSAR PolInSAR">
+<img src="assets/images/thumbs/sar.jpg" alt="Forest height map from UAVSAR PolInSAR">
 <span class="tag"><span class="q-num">01</span> SAR / PolInSAR</span>
 <strong>How tall is the forest in Gabon's Pongara National Park?</strong>
 <span class="q-desc">Canopy height from airborne UAVSAR data with the RVoG model and the Kapok library.</span>
 </a>
-
 <a class="q-card" href="projects/informal-settlement-mapping/">
-<img src="assets/images/slums-mumbai-prediction.jpg" alt="Satellite tile, ground truth and predicted slum mask">
+<img src="assets/images/thumbs/slums.jpg" alt="Satellite tile, ground truth and predicted slum mask">
 <span class="tag"><span class="q-num">02</span> Deep learning / Segmentation</span>
 <strong>Can a model trained on Mumbai find informal settlements in Kabul?</strong>
 <span class="q-desc">DeepLabV3+ and multi-stage transfer learning, tested on Kabul and Kampala.</span>
 </a>
-
 <a class="q-card" href="projects/ai4eo-nighttime-lights-europe/">
-<img src="assets/images/ai4eo/nighttime-lights-europe.jpg" alt="Nighttime light trends across Europe">
+<img src="assets/images/thumbs/nightlights.jpg" alt="Nighttime light trends across Europe">
 <span class="tag"><span class="q-num">03</span> Google Earth Engine / Time series</span>
 <strong>Which European cities are getting brighter at night?</strong>
 <span class="q-desc">Per-pixel trends in the DMSP-OLS nighttime lights archive.</span>
 </a>
-
 <a class="q-card" href="projects/ai4eo-eurosat-torchgeo/">
-<img src="assets/images/ai4eo/eurosat-torchgeo.jpg" alt="EuroSAT land-cover classes">
+<img src="assets/images/thumbs/eurosat.jpg" alt="EuroSAT land-cover classes">
 <span class="tag"><span class="q-num">04</span> TorchGeo / Multispectral</span>
 <strong>How well can 13 Sentinel-2 bands classify land cover?</strong>
 <span class="q-desc">ResNet-18 with Sentinel-2 pre-trained weights: 96.5% accuracy.</span>
 </a>
-
 </div>
 
 [See all projects →](projects/){ .md-button }

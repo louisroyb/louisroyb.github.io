@@ -33,7 +33,7 @@ theme:
     code: Roboto Mono
 
 extra_css:
-  - assets/css/extra.css
+  - assets/css/site-2026-12-03.css
 
 markdown_extensions:
   - md_in_html
