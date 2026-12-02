@@ -5,164 +5,28 @@ hide:
 
 # Projects
 
-A selection of my geospatial projects. Click any card to see the full write-up.
+Earth Observation and machine-learning work, from SAR forest structure to deep-learning segmentation. Click any card for the full write-up.
 
-<div class="grid" markdown>
+## Featured
 
-<div class="project-card" markdown>
-
-![](../assets/images/SAR.png)
-
-**[Large-Scale Forest Height Estimation Using UAVSAR PolInSAR Data](uavsar-polinsar-forest-height.md)**
-
-PolInSAR-based forest canopy height retrieval over Pongara National Park, Gabon using NASA UAVSAR data and the Kapok Python library. Coursework project for *Synthetic Aperture Radar in Forest Application* at TUM.
-
-`Python` `Kapok` `PolInSAR`
-
-[View Project →](uavsar-polinsar-forest-height.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/slums-mumbai-prediction.jpg)
-
-**[Mapping Informal Settlements with Deep Learning](informal-settlement-mapping.md)**
-
-DeepLabV3+ segmentation of slums trained on Mumbai and transferred to Kabul and Kampala, with a multi-stage transfer learning pipeline. TUM *AI for Earth Observation* team project.
-
-`PyTorch` `TorchGeo` `DeepLabV3+`
-
-[View Project →](informal-settlement-mapping.md){ .md-button }
-
-</div>
-
+<div class="q-grid">
+<a class="q-card" href="uavsar-polinsar-forest-height/"><img src="../assets/images/thumbs/sar.jpg" alt="Large-Scale Forest Height Estimation Using UAVSAR PolInSAR Data"><span class="tag"><span class="q-num">01</span> SAR / PolInSAR</span><strong>Large-Scale Forest Height Estimation Using UAVSAR PolInSAR Data</strong><span class="q-desc">Canopy height over Pongara National Park, Gabon, from NASA UAVSAR data with the RVoG model and the Kapok library.</span></a>
+<a class="q-card" href="informal-settlement-mapping/"><img src="../assets/images/thumbs/slums.jpg" alt="Mapping Informal Settlements with Deep Learning"><span class="tag"><span class="q-num">02</span> Deep learning / Segmentation</span><strong>Mapping Informal Settlements with Deep Learning</strong><span class="q-desc">DeepLabV3+ trained on Mumbai and transferred to Kabul and Kampala. Team project with Esmat Fahim.</span></a>
 </div>
 
 ## AI for Earth Observation coursework
 
-Graded assignments from the TUM course *AI4EO Platforms and Best Practices*, from classical machine learning to deep learning pipelines.
+Graded assignments from the TUM course *AI4EO Platforms and Best Practices*, from classical machine learning to deep-learning pipelines. Strongest first.
 
-<div class="grid" markdown>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/co2-regression.jpg)
-
-**[Forecasting Atmospheric CO₂ with Regression](ai4eo-co2-regression.md)**
-
-Fitted regression models to the Keeling Curve, the Mauna Loa record of atmospheric CO₂, and used them to estimate today's concentration.
-
-[View Project →](ai4eo-co2-regression.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/landsat-clustering.jpg)
-
-**[Unsupervised Clustering of Landsat 9 and Sentinel-2 Imagery](ai4eo-landsat-clustering.md)**
-
-Downloaded surface-reflectance scenes, built true-colour composites, and used k-means and hierarchical clustering to quantise pixels and group image patches.
-
-[View Project →](ai4eo-landsat-clustering.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/forest-cover-confusion.jpg)
-
-**[Forest Cover Type Classification](ai4eo-forest-cover-classification.md)**
-
-Classified forest cover type from cartographic variables using the USGS / US Forest Service Covertype dataset, and reported class-by-class results.
-
-[View Project →](ai4eo-forest-cover-classification.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/crop-type-latvia.jpg)
-
-**[Crop Type Mapping in Latvia with EuroCrops and Sentinel-2](ai4eo-crop-type-latvia.md)**
-
-Built a crop-type mapping pipeline from scratch: harmonised EuroCrops field declarations, a multi-band Sentinel-2 scene, rasterised labels and a pixel classifier.
-
-[View Project →](ai4eo-crop-type-latvia.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/nighttime-lights-europe.jpg)
-
-**[Nighttime Light Trends Across Europe](ai4eo-nighttime-lights-europe.md)**
-
-Used Google Earth Engine to analyse the DMSP-OLS nighttime lights time series and map where light intensity across Europe is rising, falling or stable.
-
-[View Project →](ai4eo-nighttime-lights-europe.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/eurosat-mlp.jpg)
-
-**[Land-Cover Classification with a Multilayer Perceptron](ai4eo-eurosat-mlp.md)**
-
-Implemented a multilayer perceptron in plain PyTorch, with no higher-level libraries, to classify EuroSAT RGB tiles into ten land-cover classes.
-
-[View Project →](ai4eo-eurosat-mlp.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/air-quality-nox.jpg)
-
-**[Forecasting Urban Air Pollution with an LSTM](ai4eo-air-quality-lstm.md)**
-
-Explored a year of hourly air-quality and weather sensor data from an Italian city and trained an LSTM to forecast pollutant concentrations.
-
-[View Project →](ai4eo-air-quality-lstm.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/eurosat-transfer.jpg)
-
-**[Transfer Learning for Land-Cover Classification with ResNet-18](ai4eo-eurosat-transfer-learning.md)**
-
-Fine-tuned an ImageNet-pretrained ResNet-18 from torchvision on EuroSAT, with preprocessing and augmentation transforms.
-
-[View Project →](ai4eo-eurosat-transfer-learning.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/eurosat-lightning.jpg)
-
-**[Reproducible Training Pipelines with PyTorch Lightning](ai4eo-eurosat-lightning.md)**
-
-Restructured the EuroSAT ResNet-18 workflow into a clean, reproducible PyTorch Lightning pipeline with logging, checkpointing and early stopping.
-
-[View Project →](ai4eo-eurosat-lightning.md){ .md-button }
-
-</div>
-
-<div class="project-card" markdown>
-
-![](../assets/images/ai4eo/eurosat-torchgeo.jpg)
-
-**[Multispectral Land-Cover Classification with TorchGeo](ai4eo-eurosat-torchgeo.md)**
-
-Moved from RGB to the full 13-band Sentinel-2 version of EuroSAT using TorchGeo, with a ResNet-18 pre-trained on Sentinel-2 imagery.
-
-[View Project →](ai4eo-eurosat-torchgeo.md){ .md-button }
-
-</div>
-
+<div class="q-grid">
+<a class="q-card" href="ai4eo-eurosat-torchgeo/"><img src="../assets/images/thumbs/eurosat.jpg" alt="Multispectral Land-Cover Classification with TorchGeo"><span class="tag"><span class="q-num">01</span> TorchGeo / Multispectral</span><strong>Multispectral Land-Cover Classification with TorchGeo</strong><span class="q-desc">13 Sentinel-2 bands, Sentinel-2 pre-trained ResNet-18: 96.5% accuracy, 93.1% IoU.</span></a>
+<a class="q-card" href="ai4eo-nighttime-lights-europe/"><img src="../assets/images/thumbs/nightlights.jpg" alt="Nighttime Light Trends Across Europe"><span class="tag"><span class="q-num">02</span> Google Earth Engine / Time series</span><strong>Nighttime Light Trends Across Europe</strong><span class="q-desc">Per-pixel DMSP-OLS trends showing where European cities are brightening, dimming or stable.</span></a>
+<a class="q-card" href="ai4eo-crop-type-latvia/"><img src="../assets/images/thumbs/croptype.jpg" alt="Crop Type Mapping in Latvia with EuroCrops"><span class="tag"><span class="q-num">03</span> Crop mapping / Sentinel-2</span><strong>Crop Type Mapping in Latvia with EuroCrops</strong><span class="q-desc">Full pipeline from EuroCrops field polygons and Sentinel-2 bands to a per-pixel crop classifier.</span></a>
+<a class="q-card" href="ai4eo-eurosat-transfer-learning/"><img src="../assets/images/thumbs/eurosat-transfer.jpg" alt="Transfer Learning for Land-Cover Classification"><span class="tag"><span class="q-num">04</span> Transfer learning / ResNet-18</span><strong>Transfer Learning for Land-Cover Classification</strong><span class="q-desc">ImageNet-pretrained ResNet-18 fine-tuned on EuroSAT: 97.7% test accuracy.</span></a>
+<a class="q-card" href="ai4eo-eurosat-lightning/"><img src="../assets/images/thumbs/eurosat-lightning.jpg" alt="Reproducible Training Pipelines with Lightning"><span class="tag"><span class="q-num">05</span> PyTorch Lightning / MLOps</span><strong>Reproducible Training Pipelines with Lightning</strong><span class="q-desc">DataModule, checkpointing, early stopping and TensorBoard: 96.4% accuracy and F1.</span></a>
+<a class="q-card" href="ai4eo-landsat-clustering/"><img src="../assets/images/thumbs/clustering.jpg" alt="Clustering Landsat 9 and Sentinel-2 Imagery"><span class="tag"><span class="q-num">06</span> Unsupervised / Clustering</span><strong>Clustering Landsat 9 and Sentinel-2 Imagery</strong><span class="q-desc">K-means and hierarchical clustering of scenes over Paraguay and Egypt.</span></a>
+<a class="q-card" href="ai4eo-air-quality-lstm/"><img src="../assets/images/thumbs/airquality.jpg" alt="Forecasting Urban Air Pollution with an LSTM"><span class="tag"><span class="q-num">07</span> LSTM / Forecasting</span><strong>Forecasting Urban Air Pollution with an LSTM</strong><span class="q-desc">Hourly sensor data; test error below natural variation for CO, benzene, NOx and NO₂.</span></a>
+<a class="q-card" href="ai4eo-eurosat-mlp/"><img src="../assets/images/thumbs/eurosat-mlp.jpg" alt="Land-Cover Classification with a Multilayer Perceptron"><span class="tag"><span class="q-num">08</span> PyTorch / MLP</span><strong>Land-Cover Classification with a Multilayer Perceptron</strong><span class="q-desc">A hand-written PyTorch baseline on EuroSAT: 50.8% test accuracy.</span></a>
+<a class="q-card" href="ai4eo-forest-cover-classification/"><img src="../assets/images/thumbs/forestcover.jpg" alt="Forest Cover Type Classification"><span class="tag"><span class="q-num">09</span> Classification / Tabular</span><strong>Forest Cover Type Classification</strong><span class="q-desc">Tuned logistic regression on 581k samples: 71.7% overall accuracy.</span></a>
+<a class="q-card" href="ai4eo-co2-regression/"><img src="../assets/images/thumbs/co2.jpg" alt="Forecasting Atmospheric CO₂ with Regression"><span class="tag"><span class="q-num">10</span> Regression / Time series</span><strong>Forecasting Atmospheric CO₂ with Regression</strong><span class="q-desc">Seasonal regression fits to the Mauna Loa Keeling Curve.</span></a>
 </div>
