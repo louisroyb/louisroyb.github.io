@@ -69,6 +69,7 @@ nav:
   - Projects:
     - "All Projects": projects/index.md
     - "Forest Height Estimation (UAVSAR PolInSAR)": projects/uavsar-polinsar-forest-height.md
+    - "Informal Settlement Mapping (Deep Learning)": projects/informal-settlement-mapping.md
   - Publications: publications.md
   - Experience: experience.md
   - Contact: contact.md
