@@ -4,7 +4,7 @@
 
 ## Overview
 
-Team project for *AI for Earth Observation* at the Technical University of Munich, with Esmat Fahim. We trained semantic segmentation models on a manually annotated very-high-resolution dataset of Mumbai and tested whether they could map informal settlements in Kabul, a city with no labelled data, and later in Kampala. Informal settlement maps support urban planning and service delivery, but ground surveys are slow and costly, so transferable remote-sensing models matter.
+Team project for *AI for Earth Observation* at the Technical University of Munich, with [Esmat Fahim](https://esmat-fahim-portfolio-gamma.vercel.app/). We trained semantic segmentation models on a manually annotated very-high-resolution dataset of Mumbai and tested whether they could map informal settlements in Kabul, a city with no labelled data, and later in Kampala. Informal settlement maps support urban planning and service delivery, but ground surveys are slow and costly, so transferable remote-sensing models matter.
 
 **Study Area:** Mumbai (training), Kabul and Kampala (transfer)  
 **Duration:** December 2024 – March 2025  

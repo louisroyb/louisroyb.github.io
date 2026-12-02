@@ -267,3 +267,6 @@
 @media (max-width: 900px) { .steps { grid-template-columns: repeat(2, 1fr); } .skills-grid { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .q-grid, .bg-grid, .steps { grid-template-columns: 1fr; } .md-typeset .hero-headline { font-size: 1.9rem; } }
 .q-card img { object-fit: contain; background: #fff; }
+.md-typeset .hero-headline em { font-style: italic; font-weight: 700; color: #3f6b12; }
+[data-md-color-scheme="slate"] .md-typeset .hero-headline em { color: #c5e1a5; }
+.q-card .q-num { color: var(--md-default-fg-color--light); margin-right: .35rem; }

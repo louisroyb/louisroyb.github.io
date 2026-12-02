@@ -10,7 +10,7 @@ hide:
 
 <p class="hero-kicker">Louis Roy Byaruhanga · Geospatial Analyst · Munich</p>
 
-<h1 class="hero-headline">From satellite pixels<br>to land decisions.</h1>
+<h1 class="hero-headline">From satellite pixels<br>to <em>land decisions.</em></h1>
 
 <p class="hero-lede">I turn Earth Observation and SAR data into evidence people can act on: deforestation checks for EU supply chains, land-cover models, and maps that stand up to questions.</p>
 
@@ -78,28 +78,28 @@ Krabi photo by [Peter Prokosch / GRID-Arendal](https://www.grida.no/resources/30
 
 <a class="q-card" href="projects/uavsar-polinsar-forest-height/">
 <img src="assets/images/SAR.png" alt="Forest height map from UAVSAR PolInSAR">
-<span class="tag">SAR · PolInSAR</span>
+<span class="tag"><span class="q-num">01</span> SAR / PolInSAR</span>
 <strong>How tall is the forest in Gabon's Pongara National Park?</strong>
 <span class="q-desc">Canopy height from airborne UAVSAR data with the RVoG model and the Kapok library.</span>
 </a>
 
 <a class="q-card" href="projects/informal-settlement-mapping/">
 <img src="assets/images/slums-mumbai-prediction.jpg" alt="Satellite tile, ground truth and predicted slum mask">
-<span class="tag">Deep learning · Segmentation</span>
+<span class="tag"><span class="q-num">02</span> Deep learning / Segmentation</span>
 <strong>Can a model trained on Mumbai find informal settlements in Kabul?</strong>
 <span class="q-desc">DeepLabV3+ and multi-stage transfer learning, tested on Kabul and Kampala.</span>
 </a>
 
 <a class="q-card" href="projects/ai4eo-nighttime-lights-europe/">
 <img src="assets/images/ai4eo/nighttime-lights-europe.jpg" alt="Nighttime light trends across Europe">
-<span class="tag">Google Earth Engine · Time series</span>
+<span class="tag"><span class="q-num">03</span> Google Earth Engine / Time series</span>
 <strong>Which European cities are getting brighter at night?</strong>
 <span class="q-desc">Per-pixel trends in the DMSP-OLS nighttime lights archive.</span>
 </a>
 
 <a class="q-card" href="projects/ai4eo-eurosat-torchgeo/">
 <img src="assets/images/ai4eo/eurosat-torchgeo.jpg" alt="EuroSAT land-cover classes">
-<span class="tag">TorchGeo · Multispectral</span>
+<span class="tag"><span class="q-num">04</span> TorchGeo / Multispectral</span>
 <strong>How well can 13 Sentinel-2 bands classify land cover?</strong>
 <span class="q-desc">ResNet-18 with Sentinel-2 pre-trained weights: 96.5% accuracy.</span>
 </a>
