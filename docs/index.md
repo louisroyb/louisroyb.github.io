@@ -4,7 +4,9 @@ hide:
   - toc
 ---
 
-![Louis Roy Byaruhanga](assets/images/profile.png){ .profile-image }
+<div class="hero" markdown>
+
+![Louis Roy Byaruhanga](assets/images/profile.jpg){ .profile-photo }
 
 # Louis Roy Byaruhanga
 
@@ -12,26 +14,16 @@ hide:
 
 *Satellite evidence for land-use change, deforestation risk, and commodity supply chains.*
 
----
-
-## About Me
-
-I am a geospatial analyst based in Munich, specialising in Earth Observation and SAR. I have two years of operational satellite-image interpretation and change detection experience at osapiens Holding GmbH, where I support EU Deforestation Regulation (EUDR) monitoring across global supply chains. My hands-on SAR work includes Sentinel-1 calibration, speckle filtering, coregistration, terrain correction, and multi-temporal change detection in SNAP, together with polarimetric coherence and Pauli decomposition of airborne UAVSAR PolInSAR data.
-
-I recently completed an M.Sc. in Land Management and Geospatial Science at the Technical University of Munich (grade 1.5), with a thesis on machine-learning-based crop type mapping of coffee and tea in Uganda. Alongside my studies I work as a Student Research Assistant at the TUM Chair of Real Estate Development on urban walkability and Germany's Carbon Atlas.
-
-Before Munich I spent six years on Uganda's national road and power-transmission infrastructure, first as a Land Acquisition Officer at UNRA and then as a Valuation Surveyor at UETCL — handling GIS-based land-suitability analysis, valuation, due diligence, and grievance management, reporting to government agencies and the communities affected.
-
-![About](assets/images/about.png){ .about-image }
-
----
-
 [View My Projects](projects/){ .md-button .md-button--primary }
 [Download CV](assets/Louis_Roy_Byaruhanga_Resume_Oct_26.pdf){ .md-button }
 
----
+</div>
 
-## Featured Work — EUDR Deforestation Monitoring
+<div class="featured" markdown>
+
+<span class="featured-kicker">Featured work</span>
+
+## EUDR Deforestation Monitoring
 
 Under the EU Deforestation Regulation, operators placing commodities such as coffee, cocoa, palm oil, rubber, soy, beef, and wood on the EU market must prove their supply chains are deforestation-free. My day-to-day at osapiens is making sure the satellite evidence behind those claims actually holds up.
 
@@ -70,6 +62,30 @@ Image credits: oil palm and coffee photos used with permission of Subhamathi Thi
 
 <div class="case-study-block" markdown>
 **Why it matters.** Deforestation monitoring is only as credible as the imagery underneath it and the human review on top of it. Getting that review right is what turns an EO pipeline into evidence a trader, a regulator, or a court can act on.
+</div>
+
+</div>
+
+</div>
+
+## About Me
+
+<div class="about-section" markdown>
+
+<div class="about-text" markdown>
+
+I am a geospatial analyst based in Munich, specialising in Earth Observation and SAR. I have two years of operational satellite-image interpretation and change detection experience at osapiens Holding GmbH, where I support EU Deforestation Regulation (EUDR) monitoring across global supply chains. My hands-on SAR work includes Sentinel-1 calibration, speckle filtering, coregistration, terrain correction, and multi-temporal change detection in SNAP, together with polarimetric coherence and Pauli decomposition of airborne UAVSAR PolInSAR data.
+
+I recently completed an M.Sc. in Land Management and Geospatial Science at the Technical University of Munich (grade 1.5), with a thesis on machine-learning-based crop type mapping of coffee and tea in Uganda. Alongside my studies I work as a Student Research Assistant at the TUM Chair of Real Estate Development on urban walkability and Germany's Carbon Atlas.
+
+Before Munich I spent six years on Uganda's national road and power-transmission infrastructure, first as a Land Acquisition Officer at UNRA and then as a Valuation Surveyor at UETCL — handling GIS-based land-suitability analysis, valuation, due diligence, and grievance management, reporting to government agencies and the communities affected.
+
+</div>
+
+<div class="about-image" markdown>
+
+![Louis Roy Byaruhanga](assets/images/about.jpg)
+
 </div>
 
 </div>
