@@ -4,26 +4,30 @@ hide:
   - toc
 ---
 
-<div class="hero" markdown>
+<div class="hero hero-xl" markdown>
 
 ![Louis Roy Byaruhanga](assets/images/profile.jpg){ .profile-photo }
 
-# Louis Roy Byaruhanga
+<p class="hero-kicker">Louis Roy Byaruhanga · Geospatial Analyst · Munich</p>
 
-**Geospatial Analyst · Earth Observation and SAR**
+<h1 class="hero-headline">From satellite pixels<br>to land decisions.</h1>
 
-*Satellite evidence for land-use change, deforestation risk, and commodity supply chains.*
+<p class="hero-lede">I turn Earth Observation and SAR data into evidence people can act on: deforestation checks for EU supply chains, land-cover models, and maps that stand up to questions.</p>
 
-[View My Projects](projects/){ .md-button .md-button--primary }
-[Download CV](assets/Louis_Roy_Byaruhanga_Resume_Oct_26.pdf){ .md-button }
+[Download CV](assets/Louis_Roy_Byaruhanga_Resume_Oct_26.pdf){ .md-button .md-button--primary }
+[Get in touch](#contact){ .md-button }
+
+<p class="hero-links"><a href="mailto:byarus69@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/louis-roy-byaruhanga-489a6997/">LinkedIn</a> · <a href="https://github.com/louisroyb">GitHub</a> · <a href="https://orcid.org/0009-0005-8474-3294">ORCID</a></p>
 
 </div>
 
+<nav class="section-nav"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#how-i-work">How I work</a><a href="#experience">Experience</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+
 <div class="featured" markdown>
 
-<span class="featured-kicker">Featured work</span>
+<span class="featured-kicker">Work · osapiens · Oct 2024 – present</span>
 
-## EUDR Deforestation Monitoring
+## EUDR Deforestation Monitoring { #work }
 
 Under the EU Deforestation Regulation, operators placing commodities such as coffee, cocoa, palm oil, rubber, soy, beef, and wood on the EU market must prove their supply chains are deforestation-free. My day-to-day at osapiens is making sure the satellite evidence behind those claims actually holds up.
 
@@ -47,7 +51,7 @@ Under the EU Deforestation Regulation, operators placing commodities such as cof
 </div>
 
 <div class="image-credits" markdown>
-Image credits: oil palm and coffee photos used with permission of Subhamathi Thiruvenkatam. Krabi photo by [Peter Prokosch / GRID-Arendal](https://www.grida.no/resources/3058), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Krabi photo by [Peter Prokosch / GRID-Arendal](https://www.grida.no/resources/3058), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 </div>
 
 <div class="case-study" markdown>
@@ -68,17 +72,144 @@ Image credits: oil palm and coffee photos used with permission of Subhamathi Thi
 
 </div>
 
-## About Me
+## Selected projects { #projects }
+
+<div class="q-grid" markdown>
+
+<a class="q-card" href="projects/uavsar-polinsar-forest-height/">
+<img src="assets/images/SAR.png" alt="Forest height map from UAVSAR PolInSAR">
+<span class="tag">SAR · PolInSAR</span>
+<strong>How tall is the forest in Gabon's Pongara National Park?</strong>
+<span class="q-desc">Canopy height from airborne UAVSAR data with the RVoG model and the Kapok library.</span>
+</a>
+
+<a class="q-card" href="projects/informal-settlement-mapping/">
+<img src="assets/images/slums-mumbai-prediction.jpg" alt="Satellite tile, ground truth and predicted slum mask">
+<span class="tag">Deep learning · Segmentation</span>
+<strong>Can a model trained on Mumbai find informal settlements in Kabul?</strong>
+<span class="q-desc">DeepLabV3+ and multi-stage transfer learning, tested on Kabul and Kampala.</span>
+</a>
+
+<a class="q-card" href="projects/ai4eo-nighttime-lights-europe/">
+<img src="assets/images/ai4eo/nighttime-lights-europe.jpg" alt="Nighttime light trends across Europe">
+<span class="tag">Google Earth Engine · Time series</span>
+<strong>Which European cities are getting brighter at night?</strong>
+<span class="q-desc">Per-pixel trends in the DMSP-OLS nighttime lights archive.</span>
+</a>
+
+<a class="q-card" href="projects/ai4eo-eurosat-torchgeo/">
+<img src="assets/images/ai4eo/eurosat-torchgeo.jpg" alt="EuroSAT land-cover classes">
+<span class="tag">TorchGeo · Multispectral</span>
+<strong>How well can 13 Sentinel-2 bands classify land cover?</strong>
+<span class="q-desc">ResNet-18 with Sentinel-2 pre-trained weights: 96.5% accuracy.</span>
+</a>
+
+</div>
+
+[See all projects →](projects/){ .md-button }
+
+## How I work { #how-i-work }
+
+<div class="steps" markdown>
+
+<div class="step" markdown>
+<span class="step-n">01</span>
+**Find the right imagery**
+
+Pick the sensor, date and resolution that can actually answer the question: Sentinel-1/2, Landsat, PlanetScope or very-high-resolution scenes.
+</div>
+
+<div class="step" markdown>
+<span class="step-n">02</span>
+**Prepare and harmonise**
+
+Calibration, speckle filtering, cloud masking, reprojection and stacking, so every layer lines up and can be compared.
+</div>
+
+<div class="step" markdown>
+<span class="step-n">03</span>
+**Model, then verify**
+
+Classical ML or deep learning where it helps, and always a human check of the output: false positives, edge cases, spatial consistency.
+</div>
+
+<div class="step" markdown>
+<span class="step-n">04</span>
+**Explain the result**
+
+Maps, case reports and briefings that customers, government agencies and communities can follow and act on.
+</div>
+
+</div>
+
+## Experience { #experience }
+
+<div class="timeline compact" markdown>
+
+<div class="timeline-entry" markdown>
+**Geospatial Analyst (Working Student)** · osapiens Holding GmbH  
+*Oct 2024 – present · Munich*  
+EUDR deforestation monitoring: multi-temporal image interpretation, model QA, customer support on flagged plots.
+</div>
+
+<div class="timeline-entry" markdown>
+**Student Research Assistant** · TUM Chair of Real Estate Development  
+*Nov 2025 – present · Munich*  
+Walkability scoring on 1 km grids and the urban Carbon Atlas for Germany.
+</div>
+
+<div class="timeline-entry" markdown>
+**Valuation Surveyor** · Uganda Electricity Transmission Company (UETCL)  
+*Jul 2021 – Jul 2023 · Kampala*  
+GIS land-suitability analysis for solar PV and transmission; supervised 8 consultants.
+</div>
+
+<div class="timeline-entry" markdown>
+**Land Acquisition Officer** · Uganda National Roads Authority (UNRA)  
+*Mar 2017 – Jun 2021 · Kampala*  
+GIS for valuation and strip maps; compensation for 5,000+ project-affected persons; 150+ grievances resolved.
+</div>
+
+</div>
+
+[Full experience →](experience/){ .md-button }
+
+## Background { #background }
+
+<div class="bg-grid" markdown>
+
+<div markdown>
+**M.Sc. Land Management and Geospatial Science**  
+Technical University of Munich · 2023 – 2026 · grade 1.5
+</div>
+
+<div markdown>
+**Master of Business Administration**  
+Diponegoro University · 2023 · First Class
+</div>
+
+<div markdown>
+**PGD Project Planning and Management**  
+Uganda Management Institute · 2020 · Valedictorian
+</div>
+
+<div markdown>
+**B.Sc. Land Economics**  
+Makerere University · 2017 · Dean's List
+</div>
+
+</div>
 
 <div class="about-section" markdown>
 
 <div class="about-text" markdown>
 
-I am a geospatial analyst based in Munich, specialising in Earth Observation and SAR. I have two years of operational satellite-image interpretation and change detection experience at osapiens Holding GmbH, where I support EU Deforestation Regulation (EUDR) monitoring across global supply chains. My hands-on SAR work includes Sentinel-1 calibration, speckle filtering, coregistration, terrain correction, and multi-temporal change detection in SNAP, together with polarimetric coherence and Pauli decomposition of airborne UAVSAR PolInSAR data.
+### About me
 
-I recently completed an M.Sc. in Land Management and Geospatial Science at the Technical University of Munich (grade 1.5), with a thesis on machine-learning-based crop type mapping of coffee and tea in Uganda. Alongside my studies I work as a Student Research Assistant at the TUM Chair of Real Estate Development on urban walkability and Germany's Carbon Atlas.
+I'm a geospatial analyst and land economist based in Munich. Before moving into Earth Observation I spent six years on Uganda's national road and power-transmission projects, handling valuation, land acquisition and grievance management for communities affected by infrastructure. That ground-level experience shapes how I read satellite data: every flagged pixel is someone's land.
 
-Before Munich I spent six years on Uganda's national road and power-transmission infrastructure, first as a Land Acquisition Officer at UNRA and then as a Valuation Surveyor at UETCL — handling GIS-based land-suitability analysis, valuation, due diligence, and grievance management, reporting to government agencies and the communities affected.
+**Memberships:** RICS Associate · RICS Accredited Mediator · Institution of Surveyors of Uganda · International Right of Way Association  
+**Languages:** English (native) · German (A2)
 
 </div>
 
@@ -90,76 +221,38 @@ Before Munich I spent six years on Uganda's national road and power-transmission
 
 </div>
 
----
-
 ## Skills
 
-- **SAR Exploitation**
+<div class="skills-grid" markdown>
 
-    ---
+<div markdown>
+**Earth Observation & SAR**
 
-    * Sentinel-1 GRD preprocessing: radiometric calibration to σ⁰, speckle filtering, coregistration, terrain correction, dB conversion
-    * Multi-temporal change detection and water masking
-    * PolSAR/PolInSAR: complex coherence, Pauli RGB decomposition, RVoG height inversion
-    * Reading backscatter, coherence, and scattering mechanisms (surface, volume, double-bounce)
+Sentinel-1 preprocessing and change detection in SNAP · PolSAR/PolInSAR · multi-temporal optical interpretation · QA of model outputs
+</div>
 
-- **Imagery Analysis**
+<div markdown>
+**Programming & machine learning**
 
-    ---
+Python (GDAL, rasterio, GeoPandas) · scikit-learn, XGBoost · PyTorch, Lightning, TorchGeo · Google Earth Engine
+</div>
 
-    * Visual interpretation of multi-temporal optical imagery
-    * Land-cover and activity change detection
-    * Corroborating SAR findings against optical data
-    * False-positive review and QA/QC of model outputs
-    * Image enhancement, noise filtering, PCA pan-sharpening
+<div markdown>
+**GIS & land administration**
 
-- **Data Sources**
+QGIS, ArcGIS Pro, PostgreSQL · valuation, land acquisition and resettlement · reporting to agencies and communities
+</div>
 
-    ---
+</div>
 
-    * Sentinel-1, Sentinel-2, Landsat 8/9
-    * PlanetScope, NASA UAVSAR
-    * Very-high-resolution aerial and satellite imagery
-    * DMSP-OLS night lights
+<div class="contact-band" markdown>
 
-- **Software**
+## Let's talk { #contact }
 
-    ---
+Working on deforestation monitoring, land-use mapping or EUDR compliance? I'm happy to hear about roles, collaborations and projects.
 
-    * QGIS, ArcGIS Pro, SNAP
-    * Google Earth Engine
-    * MATLAB
-    * PostgreSQL, Git
-
-- **Programming & Machine Learning**
-
-    ---
-
-    * Python: GDAL, rasterio, fiona, GeoPandas, NumPy, pandas
-    * scikit-learn, XGBoost, PyTorch, Lightning, TorchGeo
-    * Classification, semantic segmentation, transfer learning
-    * Geographic cross-validation
-
-- **Land Administration & Reporting**
-
-    ---
-
-    * Case reports, maps, and briefings for customers, government agencies, and communities
-    * Valuation, land acquisition, resettlement, grievance management
-    * Due diligence and risk screening
-    * RICS Associate · RICS Accredited Mediator · ISU · IRWA
-
-- **Languages**
-
-    ---
-
-    * English (native)
-    * German (A2)
-
----
-
-## Connect
-
-[GitHub](https://github.com/louisroyb){ .md-button }
+[Email me](mailto:byarus69@gmail.com){ .md-button .md-button--primary }
 [LinkedIn](https://www.linkedin.com/in/louis-roy-byaruhanga-489a6997/){ .md-button }
-[ORCID](https://orcid.org/0009-0005-8474-3294){ .md-button }
+[GitHub](https://github.com/louisroyb){ .md-button }
+
+</div>
