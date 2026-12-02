@@ -80,6 +80,7 @@ nav:
       - "Forecasting Urban Air Pollution with an LSTM": projects/ai4eo-air-quality-lstm.md
       - "Transfer Learning for Land-Cover Classification with ResNet-18": projects/ai4eo-eurosat-transfer-learning.md
       - "Reproducible Training Pipelines with PyTorch Lightning": projects/ai4eo-eurosat-lightning.md
+      - "Multispectral Land-Cover Classification with TorchGeo": projects/ai4eo-eurosat-torchgeo.md
   - Publications: publications.md
   - Experience: experience.md
   - Contact: contact.md

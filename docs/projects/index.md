@@ -153,4 +153,16 @@ Restructured the EuroSAT ResNet-18 workflow into a clean, reproducible PyTorch L
 
 </div>
 
+<div class="project-card" markdown>
+
+![](../assets/images/ai4eo/eurosat-torchgeo.jpg)
+
+**[Multispectral Land-Cover Classification with TorchGeo](ai4eo-eurosat-torchgeo.md)**
+
+Moved from RGB to the full 13-band Sentinel-2 version of EuroSAT using TorchGeo, with a ResNet-18 pre-trained on Sentinel-2 imagery.
+
+[View Project →](ai4eo-eurosat-torchgeo.md){ .md-button }
+
+</div>
+
 </div>
