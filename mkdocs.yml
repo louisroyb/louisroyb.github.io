@@ -70,6 +70,16 @@ nav:
     - "All Projects": projects/index.md
     - "Forest Height Estimation (UAVSAR PolInSAR)": projects/uavsar-polinsar-forest-height.md
     - "Informal Settlement Mapping (Deep Learning)": projects/informal-settlement-mapping.md
+    - "AI4EO coursework":
+      - "Forecasting Atmospheric CO₂ with Regression": projects/ai4eo-co2-regression.md
+      - "Unsupervised Clustering of Landsat 9 and Sentinel-2 Imagery": projects/ai4eo-landsat-clustering.md
+      - "Forest Cover Type Classification": projects/ai4eo-forest-cover-classification.md
+      - "Crop Type Mapping in Latvia with EuroCrops and Sentinel-2": projects/ai4eo-crop-type-latvia.md
+      - "Nighttime Light Trends Across Europe": projects/ai4eo-nighttime-lights-europe.md
+      - "Land-Cover Classification with a Multilayer Perceptron": projects/ai4eo-eurosat-mlp.md
+      - "Forecasting Urban Air Pollution with an LSTM": projects/ai4eo-air-quality-lstm.md
+      - "Transfer Learning for Land-Cover Classification with ResNet-18": projects/ai4eo-eurosat-transfer-learning.md
+      - "Reproducible Training Pipelines with PyTorch Lightning": projects/ai4eo-eurosat-lightning.md
   - Publications: publications.md
   - Experience: experience.md
   - Contact: contact.md
